@@ -12,7 +12,7 @@ Ubuntu 17.01 Artful Aardvark.
 +++++++++++++
 I’ve created a VirtualBox Reference Linux Virtual Machine that is available 
 for you to download as an OVA file. You can import the file into VirtualBox 
-and you will have available a complete Linux machine, with OPAM, Ocaml, all 
+and you will have available a complete Desktop Linux machine, with OPAM, Ocaml, all 
 utilities necessary for compilation, and a pulled and compiled version of the 
 Tezos source code (as of 03Nov17), and you can begin to run the node instantly,
 and compile very easily in the future.
