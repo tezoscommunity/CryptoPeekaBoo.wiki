@@ -15,6 +15,8 @@ https://www.virtualbox.org/
 2. Download the CryptoPeekaBoo .OVA machine file and verify SHA256.
 $openssl sha -sha256 CryptoPeekaBoo.ova
 SHA256: b8910a41108631bbb9af7e088608e98cd17fa687ada84b8c752c11316618d02d
+ABSOLUTELY DO NOT USE THE FILE UNLESS YOU HAVE CHECKED THE HASH. THIS ONLY
+TAKES A MINUTE.
 
 3. Start up VirtualBox on your machine (I assume your machine is 64-bit, so 
 CryptoPeekaBoo is built as a 64-bit machine; it MAY be possible to alter the 
