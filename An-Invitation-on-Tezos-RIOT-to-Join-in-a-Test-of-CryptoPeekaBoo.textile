@@ -28,7 +28,7 @@ It may also be easily imported onto cloud services such as AWS, though I have no
 this. Let us know if you are successful in  importing and running it, and what 
 architecture/infrastructure you were able to use.
 
-The VM (née CryptoPeekaBoo) could become be a great development environment, 
+The VM (née CryptoPeekaBoo) could become a great development environment, 
 especially as snapshots can be made as you go through trial and error and possibly 
 corrupt your system. A snapback takes only a few minutes. Some of you may also have 
 written, or know of open source software that we can put into CryptoPeekaBoo and create 
