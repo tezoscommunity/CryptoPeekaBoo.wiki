@@ -17,8 +17,9 @@ utilities necessary for compilation, and a pulled and compiled version of the
 Tezos source code (as of 03Nov17), and you can begin to run the node instantly,
 and compile very easily in the future.
 
-Simply download Oracle’s VirtualBox for you machine’s architecture and 
-OS (Windows/Mac/Linux), install it on your host, and then click  File/ImportAppliance 
+Simply download Oracle’s VirtualBox for you machine’s architecture 
+https://www.virtualbox.org/
+and OS (Windows/Mac/Linux), install it on your host, and then click  File/ImportAppliance 
 from VirtualBox, point to the OVA file and begin the conversion process. 
 (If you run Docker, you may already have VirtualBox installed.)
 
