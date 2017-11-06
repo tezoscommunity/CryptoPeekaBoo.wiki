@@ -7,7 +7,9 @@ CryptoPeekaBoo Version 0.0.0
 
 A Reference Virtual Machine for Tezos development and running a node. 
 Ubuntu 17.01 Artful Aardvark.
+=======
 
++++++++++++++
 I’ve created a VirtualBox Reference Linux Virtual Machine that is available 
 for you to download as an OVA file. You can import the file into VirtualBox 
 and you will have available a complete Linux machine, with OPAM, Ocaml, all 
@@ -56,4 +58,4 @@ You will need a download URL and a password. The OVA is not on GitHub, but a lit
 lace holds it there.
 
 https://github.com/tezoscommunity/CryptoPeekaBoo/wiki
-=======
++++++++++++++
