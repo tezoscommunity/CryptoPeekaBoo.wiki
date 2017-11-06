@@ -6,7 +6,8 @@ And let their thoughts contend!” Chairman Meow.
 
 “Be the Node you want the Blockchain to become!” Karamchand.
 
-A Reference Virtual Machine for Tezos development and running a node. Ubuntu 17.01 Artful Aardvark.
+A Reference Virtual Machine for Tezos development and running a node. 
+Ubuntu 17.01 Artful Aardvark.
 
 I’ve created a VirtualBox Reference Linux Virtual Machine that is available 
 for you to download
