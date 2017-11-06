@@ -1,7 +1,7 @@
 =======
 05Nov17
 CryptoPeekaBoo Version 0.0.0
-“Let’s stand up 10,000 Nodes! And let their thoughts contend!” Chairman Meow.
+“Let stand up 10,000 Nodes! And let their thoughts contend!” Chairman Meow.
 
 “Be the Node you want the Blockchain to become!” Karamchand.
 
