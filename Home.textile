@@ -22,7 +22,7 @@ https://www.virtualbox.org/
 
 2. Download the CryptoPeekaBoo .OVA machine file and verify SHA256.
 $openssl sha -sha256 CryptoPeekaBoo.ova
-SHA256: b8910a41108631bbb9af7e088608e98cd17fa687ada84b8c752c11316618d02d
+SHA256: c8b8b957a7b2054c35d4f9af9fd798163c00ac50d35e5666981c730ae0d22484
 ABSOLUTELY DO NOT USE THE FILE UNLESS YOU HAVE CHECKED THE HASH. THIS ONLY
 TAKES A MINUTE.
 
