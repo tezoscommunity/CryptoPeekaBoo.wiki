@@ -27,23 +27,23 @@ It may also be easily imported onto cloud services such as AWS, though I have no
 this. Let us know if you are successful in  importing and running it, and what 
 architecture/infrastructure you were able to use.
 
-The VM (née CryptoPeekaBoo) would be a great development environment, especially as 
-snapshots can be made as you go through trial and error and possibly corrupt your system. 
-A snapback takes only a few minutes. Some of you may also have written, or know of 
-open source software that we can put into CryptoPeekaBoo and create an IDE environment. 
-Collaboration across machines and time zones, with audio, video, poster-boarding and 
-such may prove helpful for the future, if not downright fun. 
+The VM (née CryptoPeekaBoo) would be a great development environment, 
+especially as snapshots can be made as you go through trial and error and possibly 
+corrupt your system. A snapback takes only a few minutes. Some of you may also have 
+written, or know of open source software that we can put into CryptoPeekaBoo and create 
+an IDE environment. Collaboration across machines and time zones, with audio, video, 
+poster-boarding and such may prove helpful for the future, if not downright fun. 
 
-I’ve installed GNOME desktop with Linux Ubuntu 17.10 Artful Aardvark, and many people familiar
-with the Windows/Mac desktop will feel very comfortable in this development environment. I’ve
-also give instructions on how to use GrubLoader to boot into a console environment, if that is
-your working style, or it is trivial to SSH into the machine from any terminal on your desktop.
-After logging on, an instruction sheet will load on your desktop giving you full information on 
-installation and use.
+I’ve installed GNOME desktop with Linux Ubuntu 17.10 Artful Aardvark, and many 
+people familiar with the Windows/Mac desktop will feel very comfortable in this development 
+environment. I’ve also give instructions on how to use GrubLoader to boot into a console 
+environment, if that is your working style, or it is trivial to SSH into the machine 
+from any terminal on your desktop. After logging on, an instruction sheet will load on 
+your desktop giving you full information on installation and use.
 
-It may be best for Windows users to use a VM such as this to create a “native” Linux environment
-inside of Windows, rather than attempt to compile natively on a Windows machine; you would do
-well to not start a long trail of tears.
+It may be best for Windows users to use a VM such as this to create a “native” 
+Linux environment inside of Windows, rather than attempt to compile natively on a Windows 
+machine; you would do well to not start a long trail of tears.
 
 Even if you do not wish to run a node, you may use this handsome little machine as a native
 Linux experimentation environment. For those of you who have never tried Linux, you will be
@@ -53,8 +53,8 @@ I would like to have a few test pilots for this bitcraft before releasing it to 
 in case there are problems, like the wings falling off, and then I can open it to everyone.
 
 PLEASE DM ME KNOW IF YOU WISH TO PILOT THE 0 VERSION.
-You will need a download URL and a password. The OVA is not on GitHub, but a little Wiki place holds
-it there.
+You will need a download URL and a password. The OVA is not on GitHub, but a little Wiki p
+lace holds it there.
 
 https://github.com/tezoscommunity/CryptoPeekaBoo/wiki
 =======
