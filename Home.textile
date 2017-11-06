@@ -7,8 +7,7 @@ by Zero-Hour-Zulu
 
 Contact me on RIOT to get the download link and password.
 
-
-========================Begin Instructions===================================
+============Begin Instructions========================================================
 1. Install Oracle VirtualBox appropriate to your machine and architecture:
 https://www.virtualbox.org/
 
@@ -51,4 +50,4 @@ as of 03Nov17. Rebuild in each account from the Tezos GitHub as appropriate.
 
 Further, very detailed instructions will be given on an open note on your destop
 once you log into the Administrator or Ozzy account.
-========================End Instructions===================================
+============End Instructions========================================================
