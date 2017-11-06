@@ -55,6 +55,7 @@ in case there are problems, like the wings falling off, and then I can open it t
 
 PLEASE DM ME KNOW IF YOU WISH TO PILOT THE 0 VERSION.
 I will give you a download URL and a password. The OVA is not on GitHub; the file is too large.
+(Click on "Home," the initial page of this Wiki, for instructions after download.)
 
 https://github.com/tezoscommunity/CryptoPeekaBoo/wiki
 +++++++++++++
