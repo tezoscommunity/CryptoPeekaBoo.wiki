@@ -54,7 +54,7 @@ I would like to have a few test pilots for this bitcraft before releasing it to 
 in case there are problems, like the wings falling off, and then I can open it to everyone.
 
 PLEASE DM ME KNOW IF YOU WISH TO PILOT THE 0 VERSION.
-You will need a download URL and a password. The OVA is not on GitHub; the file is too large.
+I will give you a download URL and a password. The OVA is not on GitHub; the file is too large.
 
 https://github.com/tezoscommunity/CryptoPeekaBoo/wiki
 +++++++++++++
