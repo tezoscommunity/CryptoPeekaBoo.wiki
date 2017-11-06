@@ -6,7 +6,7 @@ CryptoPeekaBoo Version 0.0.0
 “Be the Node you want the Blockchain to become!” Karamchand.
 
 A Reference Virtual Machine for Tezos development and running a node. 
-Ubuntu 17.01 Artful Aardvark.
+Ubuntu 17.10 Artful Aardvark.
 =======
 
 +++++++++++++
