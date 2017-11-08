@@ -15,7 +15,7 @@ bq. “Be the Node you want the blockchain to become!” Karamchand
 
 Contact me on RIOT to get the download link and password.
 The OVA file is about 4.58 GB, and is downloadable from a URL
-I will provide you.
+or TORRENT I will provide you.
 
 ============Begin Instructions========================================================
 1. Install Oracle VirtualBox appropriate to your machine and architecture:
