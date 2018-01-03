@@ -14,9 +14,10 @@ bq. “Be the Node you want the blockchain to become!” Karamchand
 
 
 Contact me on RIOT to get the download link and password.
-The OVA file is about 4.58 GB, and is downloadable from a URL
-or TORRENT I will provide you.
-
+The OVA file is about 4.58 GB, and is downloadable from a TORRENT.
+========Torrent-03Jan18=====
+magnet:?xt=urn:btih:44fedc4b6c862190a2c25306dd3cc1a419e224f3&dn=CryptoPeekaBoo&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.skyts.net%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.safe.moe%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.piratepublic.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.pirateparty.gr%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=udp%3a%2f%2fallesanddro.de%3a1337%2fannounce&tr=udp%3a%2f%2f9.rarbg.com%3a2710%2fannounce&tr=udp%3a%2f%2fp4p.arenabg.com%3a1337%2fannounce&tr=udp%3a%2f%2fpackages.crunchbangplusplus.org%3a6969%2fannounce&tr=http%3a%2f%2fp4p.arenabg.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2fpublic.popcorn-tracker.org%3a6969%2fannounce&tr=udp%3a%2f%2ftracker2.christianbro.pw%3a6969%2fannounce&tr=udp%3a%2f%2ftracker1.xku.tv%3a6969%2fannounce&tr=udp%3a%2f%2ftracker1.wasabii.com.tw%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.zer0day.to%3a1337%2fannounce&tr=http%3a%2f%2f91.218.230.81%3a6969%2fannounce&tr=udp%3a%2f%2fpeerfect.org%3a6969%2fannounce
+============================
 ============Begin Instructions========================================================
 1. Install Oracle VirtualBox appropriate to your machine and architecture:
 https://www.virtualbox.org/
