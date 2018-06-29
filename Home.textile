@@ -47,7 +47,7 @@ It will boot on your desktop in an application window.
 5. Three logins are presented: 
 "Administrator" (password: "walden”); 
 "Admin" (password: "cryptopeekaboo") and 
-"Ozzy Ocamel" (password: "tezos"). 
+"Ozzy" (password: "tezos"). 
 
 The very first time you log into any of these accounts, you will be forced
 to change the password. Password complexity has been disabled, and minlen has
